@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | SOLEVA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header"><a class="logo" href="index.html">SOLEVA<span>.</span></a><button class="menu-toggle" aria-label="Open navigation">☰</button><nav class="nav"><a href="index.html">Home</a><a href="collection.html">Collection</a><a href="gallery.html">Gallery</a><a class="active" href="contact.html">Contact</a></nav><button class="theme-toggle" type="button">☾ Dark</button></header>
+<main>
+  <section class="page-hero"><p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p><h1>Let's find your<br><em>perfect pair.</em></h1><p>Questions about sizing, styles or your order? Send us a message.</p></section>
+  <section class="section contact-layout">
+    <div class="contact-details"><p class="eyebrow">GET IN TOUCH</p><h2>Say hello.</h2><p>Our sample customer-care team is here to help with footwear and order enquiries.</p><div class="detail"><strong>Email</strong><span>hello@soleva.example</span></div><div class="detail"><strong>Phone</strong><span>+91 90000 12345</span></div><div class="detail"><strong>Hours</strong><span>Monday–Saturday, 10 AM–6 PM</span></div>
+      <iframe class="map-frame" title="Map showing Pune, Maharashtra" src="https://www.google.com/maps?q=Pune%2C%20Maharashtra&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <form id="contactForm" class="contact-form">
+      <p class="eyebrow">CONTACT FORM</p><h2>Send an enquiry</h2>
+      <label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" minlength="2" required>
+      <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+      <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+      <label for="date">Preferred contact date</label><input id="date" name="date" type="date" required>
+      <label for="size">Shoe size (UK)</label><input id="size" name="size" type="number" min="3" max="12" placeholder="e.g. 6" required>
+      <label for="category">What are you interested in?</label><select id="category" name="category" required><option value="">Choose a category</option><option>Sneakers</option><option>Heels</option><option>Casual shoes</option><option>Order support</option></select>
+      <label for="message">Message</label><textarea id="message" name="message" rows="4" minlength="10" placeholder="Tell us how we can help..." required></textarea>
+      <label class="check-label"><input type="checkbox" required> I agree to be contacted about this enquiry.</label>
+      <button class="btn" type="submit">Send enquiry</button><p id="formMessage" class="form-message" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer class="footer"><a class="logo" href="index.html">SOLEVA<span>.</span></a><p>Step into your style.</p><p>© 2026 SOLEVA Footwear. Student website project.</p></footer><button id="topBtn" class="top-btn" aria-label="Back to top">↑</button><script src="js/script.js"></script>
+</body></html>
